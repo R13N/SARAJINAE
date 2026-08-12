@@ -1,1 +1,1 @@
-<b>test</b>
+<p align="center">Text</p>
